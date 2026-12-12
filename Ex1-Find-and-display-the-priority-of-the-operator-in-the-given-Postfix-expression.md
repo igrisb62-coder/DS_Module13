@@ -1,15 +1,25 @@
 # EX 1 Display operator precedence in the infix expression.
 
-## DATE : 
+## DATE : 12.12.2026
 ## AIM:
 To write a C program to find and display the priority of the operator in the given Postfix expression "(P%Q)/A*B^C+(R-S/U)+W^V"
 
 ## Algorithm
 1.Start the program.
+
+
 2.Define the priority() function to return the priority of operators.
+
+
 3.Initialize the string containing operators and operands.
+
+
 4.Loop through each character in the string.
+
+
 5.For each operator, call the priority() function to determine its priority.
+
+
 6.Print the operator and its corresponding priority level.
 7.End. 
 
